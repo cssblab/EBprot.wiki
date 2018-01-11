@@ -49,4 +49,43 @@ The pdf plots are saved in the `Working Directory` folder
 
 ![](images/EBConvplots.png)
 
+# Quick Start with EBprotV2
+
+A quick start guide for **EBprotV2** using [Sample Files](../blob/master/Samples)
+
+## Loading the Input Matrix
+
+1. Select `Generic Matrix Upload` under `Load`  
+
+![](images/genericUpload.png)
+
+2. Select the file path of `EBprotV2_Sample.txt` for `File` option
+
+3. Insert the `Sequence` and `Proteins` columns under `Text` columns and insert the rest of the columns (i.e. TN/ERPR, TN/HER2) under `Main` columns. 
+
+4. Press `OK`
+
+![](images/getInputEBV2.png)
+
+## Run EBprotV2
+
+1. Select `EBprotV2` under `EBprot` button
+
+![](images/selectEBV2.png)
+
+2. Fill out the parameters based on the [Sample Parameters for EBprotV2](../blob/master/Samples#ebprotv2-parameters). Note that you need to deselect the default options using `<` button for `Group X data` when using Sample files. 
+
+![](images/EBV2parameters.png)
+
+3. Press 'OK' to start running.  
+NOTE THAT If you have any anti-virus software running, you might be prompted to give access to `EBprotV2.exe` and `EBprotV2_PLOT.exe`. Please grant access to all of them.
+
+4. At the end of the processing, you will obtain one output matrix and two pdf plots, `DensityPlots_EBprotV2.pdf` and `EBprotV2_PPscoreplot.pdf`.  
+
+The output matrix is shown on Perseus  
+![](images/EBV2output.png)
+
+The pdf plots are saved in the `Working Directory` folder  
+
+![](images/EBV2plots.png)
 
