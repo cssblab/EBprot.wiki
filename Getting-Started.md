@@ -17,7 +17,7 @@ Confirm that PluginEBprot has been successfully installed by checking whether th
 
 # Quick Start with EBprotWithConversion
 
-A quick start guide for **EBprotWithConversion** using [Sample Files](../Samples)
+A quick start guide for **EBprotWithConversion** using [Sample Files](../blob/master/Samples)
 
 ## Loading the Input Matrix
 
