@@ -32,7 +32,7 @@ A quick start guide for **EBprotWithConversion** using [Sample Files](../blob/ma
 
 ![](images/selectEBConv.png)
 
-2. Fill out the parameters based on the [Sample Parameters for EBprotWithRatioConversion](../blob/master/Samples). Note that you need to deselect the default options using `<` button for `Group X data` when using Sample files. 
+2. Fill out the parameters based on the [Sample Parameters for EBprotWithRatioConversion](../blob/master/Samples#ebprotwithratioconversion-parameters). Note that you need to deselect the default options using `<` button for `Group X data` when using Sample files. 
 
 ![](images/EBConvparameters1.png)
 ![](images/EBConvparameters2.png)
@@ -41,9 +41,12 @@ A quick start guide for **EBprotWithConversion** using [Sample Files](../blob/ma
 NOTE THAT If you have any anti-virus software running, you might be prompted to give access to `EBprot.MakeGrpData.exe`, `EBprotV2.exe` and `EBprotV2_PLOT.exe`. Please grant access to all of them.
 
 4. At the end of the processing, you will obtain one output matrix and two pdf plots, `DensityPlots_EBprotV2.pdf` and `EBprotV2_PPscoreplot.pdf`
+
 The output matrix is shown on Perseus
 ![](images/EBConvoutput.png)
+
 The pdf plots are saved in the `Working Directory` folder
+
 ![](images/EBConvplots.png)
 
 
