@@ -9,7 +9,7 @@
 
 Follow the instructions on [Perseus Download and Installation Guide](http://www.coxdocs.org/doku.php?id=perseus:common:download_and_installation) to install PERSEUS.
 
-Follow the instructions on [PluginEBprot Installation](../blob/master/README.md#installing) to install PluginEBprot.
+Follow the instructions on [PluginEBprot Installation](..#installing) to install PluginEBprot.
 
 Confirm that PluginEBprot has been successfully installed by checking whether the `EBprot` button is available under `Processing`
 
