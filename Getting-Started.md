@@ -40,12 +40,12 @@ A quick start guide for **EBprotWithConversion** using [Sample Files](../blob/ma
 3. Press 'OK' to start running.  
 NOTE THAT If you have any anti-virus software running, you might be prompted to give access to `EBprot.MakeGrpData.exe`, `EBprotV2.exe` and `EBprotV2_PLOT.exe`. Please grant access to all of them.
 
-4. At the end of the processing, you will obtain one output matrix and two pdf plots, `DensityPlots_EBprotV2.pdf` and `EBprotV2_PPscoreplot.pdf`
+4. At the end of the processing, you will obtain one output matrix and two pdf plots, `DensityPlots_EBprotV2.pdf` and `EBprotV2_PPscoreplot.pdf`.  
 
-The output matrix is shown on Perseus
+The output matrix is shown on Perseus  
 ![](images/EBConvoutput.png)
 
-The pdf plots are saved in the `Working Directory` folder
+The pdf plots are saved in the `Working Directory` folder  
 
 ![](images/EBConvplots.png)
 
