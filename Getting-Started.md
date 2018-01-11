@@ -1,7 +1,7 @@
 # Contents
 
 - [Getting PluginEBprot](#getting-pluginebprot)
-- [Quick Start with EBprotWithConversion](#quick-start-with-ebprotwithconversion)
+- [Quick Start with EBprotWithRatioConversion](#quick-start-with-ebprotwithratioconversion)
   - [Loading the Input Matrix](#loading-the-input-matrix)
   - [Run EBprotWithRatioConversion](#run-ebprotwithratioconversion)
 - [Quick Start with EBprotV2](#quick-start-with-ebprotv2)
@@ -18,9 +18,9 @@ Confirm that PluginEBprot has been successfully installed by checking whether th
 
 ![](images/EBprotButton.png)
 
-# Quick Start with EBprotWithConversion
+# Quick Start with EBprotWithRatioConversion
 
-A quick start guide for **EBprotWithConversion** using [Sample Files](../blob/master/Samples)
+A quick start guide for **EBprotWithRatioConversion** using [Sample Files](../blob/master/Samples)
 
 ## Loading the Input Matrix
 
