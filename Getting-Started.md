@@ -16,7 +16,7 @@ Follow the instructions on [PluginEBprot Installation](..#installing) to install
 
 Confirm that PluginEBprot has been successfully installed by checking whether the `EBprot` button is available under `Processing`
 
-![](images/EBprotButton.png)
+![](images/selectEBConv.png)
 
 # Quick Start with EBprotV2.GrpComparisons
 
