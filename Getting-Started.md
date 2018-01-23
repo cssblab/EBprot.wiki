@@ -1,9 +1,9 @@
-# Contents
+# Content
 
 - [Getting PluginEBprot](#getting-pluginebprot)
-- [Quick Start with EBprotWithRatioConversion](#quick-start-with-ebprotwithratioconversion)
+- [Quick Start with EBprotV2.GrpComparisons](#quick-start-with-ebprotv2grpcomparisons)
   - [Loading the Input Matrix](#loading-the-input-matrix)
-  - [Run EBprotWithRatioConversion](#run-ebprotwithratioconversion)
+  - [Run EBprotV2.GrpComparisons](#run-ebprotv2grpcomparisons)
 - [Quick Start with EBprotV2](#quick-start-with-ebprotv2)
   - [Loading the Input Matrix](#loading-the-input-matrix-1)
   - [Run EBprotV2](#run-ebprotv2)
@@ -18,9 +18,9 @@ Confirm that PluginEBprot has been successfully installed by checking whether th
 
 ![](images/EBprotButton.png)
 
-# Quick Start with EBprotWithRatioConversion
+# Quick Start with EBprotV2.GrpComparisons
 
-A quick start guide for **EBprotWithRatioConversion** using [Sample Files](../blob/master/Samples)
+A quick start guide for **EBprotV2.GrpComparisons** using [Sample Files](../blob/master/Samples)
 
 ## Loading the Input Matrix
 
@@ -36,9 +36,9 @@ A quick start guide for **EBprotWithRatioConversion** using [Sample Files](../bl
 
 ![](images/getInputEBConv.png)
 
-## Run EBprotWithRatioConversion
+## Run EBprotV2.GrpComparisons
 
-1. Select `EBprotWithRatioConversion` under `EBprot` button
+1. Select `EBprotV2.GrpComparisons` under `EBprot` button
 
 ![](images/selectEBConv.png)
 
