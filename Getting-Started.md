@@ -20,7 +20,7 @@ Confirm that PluginEBprot has been successfully installed by checking whether th
 
 # Quick Start with EBprotV2.GrpComparisons
 
-A quick start guide for **EBprotV2.GrpComparisons** using [Sample Files](../blob/master/Samples)
+A quick start guide for **EBprotV2.GrpComparisons** using [Sample Files](../blob/master/Samples#ebprotv2grpcomparisons-parameters)
 
 ## Loading the Input Matrix
 
@@ -28,7 +28,7 @@ A quick start guide for **EBprotV2.GrpComparisons** using [Sample Files](../blob
 
 ![](images/genericUpload.png)
 
-2. Select the file path of `EBprotWithConv_Sample.txt` for `File` option
+2. Select the file path of `EBprotV2GrpComp_Sample.txt` for `File` option
 
 3. Insert the `Sequence` and `Proteins` columns under `Text` columns and insert the rest of the columns (i.e. BC1, BC14, ..., BC46) under `Main` columns. 
 
@@ -42,7 +42,7 @@ A quick start guide for **EBprotV2.GrpComparisons** using [Sample Files](../blob
 
 ![](images/selectEBConv.png)
 
-2. Fill out the parameters based on the [Sample Parameters for EBprotWithRatioConversion](../blob/master/Samples#ebprotwithratioconversion-parameters). Note that you need to deselect the default options using `<` button for `Group X data` when using Sample files. 
+2. Fill out the parameters based on the [Sample Parameters for EBprotWithRatioConversion](../blob/master/Samples#ebprotv2grpcomparisons-parameters). Note that you need to deselect the default options using `<` button for `Group X data` when using Sample files. 
 
 ![](images/EBConvparameters1.png)
 ![](images/EBConvparameters2.png)
@@ -61,7 +61,7 @@ The pdf plots are saved in the `Working Directory` folder
 
 # Quick Start with EBprotV2
 
-A quick start guide for **EBprotV2** using [Sample Files](../blob/master/Samples)
+A quick start guide for **EBprotV2** using [Sample Files](../blob/master/Samples#ebprotv2-parameters)
 
 ## Loading the Input Matrix
 
